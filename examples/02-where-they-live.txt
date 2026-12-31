@@ -1,0 +1,2 @@
+olena:x:1001:1001:Olena:/home/olena:/bin/bash
+name    uid  gid  comment home       shell

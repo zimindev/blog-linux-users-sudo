@@ -1,0 +1,2 @@
+# who  from where = (as whom)  what
+deploy ALL=(root) NOPASSWD: /usr/bin/systemctl reload nginx
